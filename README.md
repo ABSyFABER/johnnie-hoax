@@ -11,7 +11,7 @@ Single-page urban-noir landing website for independent hip-hop producer, beatmak
 
 - **Hero & Mission:** Full-viewport cinematic portrait (`#BUYBACKAFRICA`) with forever-free core promise banner.
 - **The Intention:** Artist statement and noir alleyway portrait.
-- **The Music:** Lazy-loaded SoundCloud embeds for **#BUYBACKAFRICA** (autoplay on) and **The Senegal EP** (autoplay off).
+- **The Music:** Lazy-loaded 450px SoundCloud tracklist embed for **#BUYBACKAFRICA** (autoplay on).
 - **Connect:** Direct links to WhatsApp (`@johnniehoax`), Email (`johnniehoax@proton.me`), and SoundCloud (`/johnnie-hoax`).
 - **Support the Movement:** Voluntary PayPal support keeping the music free forever.
 
