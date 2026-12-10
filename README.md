@@ -13,7 +13,7 @@ Single-page urban-noir landing website for independent hip-hop producer, beatmak
 - **The Intention:** Artist statement and noir alleyway portrait.
 - **The Music:** Lazy-loaded 450px SoundCloud tracklist embed for **#BUYBACKAFRICA** (autoplay on).
 - **Connect:** Direct links to WhatsApp (`@johnniehoax`), Email (`johnniehoax@proton.me`), and SoundCloud (`/johnnie-hoax`).
-- **Support the Movement:** Voluntary PayPal support keeping the music free forever.
+- **Support the Movement:** Voluntary Ko-fi support keeping the music free forever.
 
 ## Structure
 

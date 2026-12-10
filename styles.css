@@ -1285,10 +1285,53 @@ button {
   gap: 18px;
 }
 
-.btn-donate {
-  padding: 18px 42px;
-  font-size: 1.05rem;
-  letter-spacing: 0.18em;
+.kofi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: linear-gradient(
+    135deg,
+    rgba(212, 175, 55, 0.18) 0%,
+    rgba(16, 20, 26, 0.94) 48%,
+    rgba(255, 69, 0, 0.14) 100%
+  );
+  border: 1px solid rgba(212, 175, 55, 0.52);
+  box-shadow:
+    0 12px 34px rgba(0, 0, 0, 0.55),
+    0 0 26px rgba(212, 175, 55, 0.2),
+    inset 0 1px 0 rgba(255, 232, 150, 0.25);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.3s var(--ease-out),
+    border-color 0.25s ease, background 0.25s ease;
+}
+
+.kofi-btn img {
+  display: block;
+  height: 36px;
+  width: auto;
+  border: 0;
+  border-radius: 6px;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
+  transition: filter 0.25s ease, transform 0.25s var(--ease-out);
+}
+
+.kofi-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold-bright);
+  box-shadow:
+    0 16px 42px rgba(0, 0, 0, 0.65),
+    0 0 32px rgba(255, 215, 0, 0.38),
+    0 0 18px rgba(255, 69, 0, 0.22),
+    inset 0 1px 0 rgba(255, 240, 178, 0.38);
+}
+
+.kofi-btn:hover img {
+  filter: brightness(1.06) drop-shadow(0 4px 12px rgba(0, 0, 0, 0.55));
+}
+
+.kofi-btn:active {
+  transform: translateY(0);
 }
 
 .support-reassurance {
