@@ -1095,6 +1095,18 @@ button {
   z-index: 2;
 }
 
+.player-shell--tall {
+  min-height: 450px;
+}
+
+.player-shell--tall iframe {
+  height: 450px;
+}
+
+.player-attribution {
+  margin-top: 8px;
+}
+
 .player-placeholder {
   position: absolute;
   inset: 0;
