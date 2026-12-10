@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Johnnie Hoax — Music Made to Elevate</title>
+  <meta
+    name="description"
+    content="Johnnie Hoax is an independent hip-hop producer, beatmaker, and lyricist creating music with positive intention to calm the mind and broaden perspective. Always free."
+  />
+  <meta name="theme-color" content="#0B0E12" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://absyfaber.github.io/johnnie-hoax/" />
+  <meta property="og:title" content="Johnnie Hoax — Music Made to Elevate" />
+  <meta
+    property="og:description"
+    content="Beats &amp; rhymes crafted with intention to positively affect the mind — calming, centering, and inspiring a broader way of perceiving the world. Forever free."
+  />
+  <meta property="og:image" content="https://absyfaber.github.io/johnnie-hoax/assets/og-johnnie-hoax.jpg" />
+  <meta property="og:image:alt" content="Johnnie Hoax portrait with glowing Africa-shaped gold pendant against a night city skyline" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Johnnie Hoax — Music Made to Elevate" />
+  <meta
+    name="twitter:description"
+    content="Independent hip-hop made with intention to elevate the mind. Always free. Positive energy for a chaotic world."
+  />
+  <meta name="twitter:image" content="https://absyfaber.github.io/johnnie-hoax/assets/og-johnnie-hoax.jpg" />
+
+  <!-- Favicon — Gold Africa Pendant Motif (also saved as favicon.svg) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='15%25' y1='10%25' x2='85%25' y2='90%25'%3E%3Cstop offset='0%25' stop-color='%23fff2b2'/%3E%3Cstop offset='40%25' stop-color='%23ffd700'/%3E%3Cstop offset='100%25' stop-color='%238c6914'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230b0e12'/%3E%3Ccircle cx='32' cy='11' r='2.6' fill='none' stroke='%23d4af37' stroke-width='1.8'/%3E%3Cpath d='M25.5 14.2L34.8 14.5L38.2 17.8L42.5 18.8L45.4 24.5L49.5 27.2L46.8 33.8L43.2 38.5L41.8 45.2L36.5 53.5L32.2 54.4L29.6 48.2L28.8 40.6L25.4 36.2L19.5 35.4L15.4 30.8L14.8 25.0L18.4 19.6L22.2 16.5Z' fill='url(%23g)'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Heavy Block Display + Clean Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======================================================================
+       STICKY HEADER
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="#top" aria-label="Johnnie Hoax — Back to top">
+        <svg class="brand-pendant" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="navGold" x1="15%" y1="10%" x2="85%" y2="90%">
+              <stop offset="0%" stop-color="#fff2b2" />
+              <stop offset="40%" stop-color="#ffd700" />
+              <stop offset="100%" stop-color="#b88919" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M25.5 10.2 L34.8 10.5 L38.2 13.8 L42.5 14.8 L45.4 20.5 L49.5 23.2 L46.8 29.8 L43.2 34.5 L41.8 41.2 L36.5 49.5 L32.2 50.4 L29.6 44.2 L28.8 36.6 L25.4 32.2 L19.5 31.4 L15.4 26.8 L14.8 21.0 L18.4 15.6 L22.2 12.5 Z"
+            fill="url(#navGold)"
+          />
+        </svg>
+        <span class="brand-logo-text">J<span class="brand-logo-dot">.</span> HOAX</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="#music">Music</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#connect">Connect</a>
+        <a class="nav-link" href="#support">Support</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-mobile"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation" aria-hidden="true">
+    <a class="nav-link" href="#music">Music</a>
+    <a class="nav-link" href="#about">About</a>
+    <a class="nav-link" href="#connect">Connect</a>
+    <a class="nav-link" href="#support">Support</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         1. HERO SECTION
+         ==================================================================== -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <picture class="hero-media">
+          <source srcset="assets/hero-johnnie-hoax.webp" type="image/webp" />
+          <img
+            class="hero-bg-img"
+            src="assets/hero-johnnie-hoax.jpg"
+            alt="Johnnie Hoax night-city portrait wearing a glowing Africa-shaped gold pendant over a misty lit skyline with #BUYBACKAFRICA branding"
+            width="1600"
+            height="1600"
+            fetchpriority="high"
+          />
+        </picture>
+        <div class="hero-beam"></div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-tagline">Positive energy for a chaotic world.</p>
+          <h1 class="hero-title" id="hero-heading">Johnnie Hoax</h1>
+          <p class="hero-subline">
+            Beats &amp; rhymes made to elevate the mind. Always free.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-gold"
+              id="hero-listen-btn"
+              href="https://soundcloud.com/johnnie-hoax"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.56 8.87V17h8.76c1.48 0 2.68-1.2 2.68-2.68 0-1.45-1.15-2.63-2.59-2.68-.32-2.29-2.29-4.06-4.67-4.06-1.69 0-3.17.9-3.99 2.24-.06.09-.19-.21-.19-.95zm-1.48.94c-.41 0-.75.34-.75.75v5.69c0 .41.34.75.75.75s.75-.34.75-.75v-5.69c0-.41-.34-.75-.75-.75zm-2.68 1.56c-.41 0-.75.34-.75.75v4.13c0 .41.34.75.75.75s.75-.34.75-.75v-4.13c0-.41-.34-.75-.75-.75zm-2.68 1.19c-.41 0-.75.34-.75.75v2.94c0 .41.34.75.75.75s.75-.34.75-.75v-2.94c0-.41-.34-.75-.75-.75zm-2.68 1.44c-.41 0-.75.34-.75.75v1.5c0 .41.34.75.75.75s.75-.34.75-.75v-1.5c0-.41-.34-.75-.75-.75z" />
+              </svg>
+              Listen on SoundCloud
+            </a>
+
+            <a class="btn btn-noir" id="hero-support-btn" href="#support">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+              Support the Movement
+            </a>
+          </div>
+
+          <div class="hero-promise" role="note" aria-label="Core promise">
+            <span class="hero-promise-label">Core Promise</span>
+            <span class="hero-promise-text">Independent hip-hop — <strong>free now, free forever.</strong></span>
+          </div>
+        </div>
+
+        <a class="hero-scroll-cue" href="#about" aria-label="Scroll down to The Intention">
+          <span>Scroll</span>
+          <span class="hero-scroll-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         STANDOUT PROMISE BANNER
+         ==================================================================== -->
+    <div class="promise-ribbon" role="region" aria-label="Forever Free Promise">
+      <div class="container promise-ribbon-inner">
+        <span class="promise-tag">Always Free</span>
+        <p class="promise-statement">
+          Every beat, every verse, every release — the music is and will <strong>always be free</strong> for anyone who needs it.
+        </p>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         2. ABOUT / THE INTENTION SECTION
+         ==================================================================== -->
+    <section class="section section-dark" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">Producer &middot; Beatmaker &middot; Lyricist</span>
+          <h2 class="section-heading" id="about-heading">The Intention</h2>
+
+          <p class="about-lead">
+            Johnnie Hoax is an independent hip-hop artist who produces his own beats and writes and performs every verse himself — built from the ground up with one clear purpose.
+          </p>
+
+          <p class="about-body">
+            Every frequency, drum pattern, and bar is crafted with intention: to have a genuine, positive effect on the listener's mind. Not noise to numb out to, and not a product to sell — sound designed to calm the nervous system, center your thoughts, and open up a broader way of thinking and perceiving the world.
+          </p>
+
+          <div class="intention-pillars">
+            <article class="pillar">
+              <h3 class="pillar-title">Calm</h3>
+              <p class="pillar-desc">Grounded rhythms and atmospheric production built to quiet the static.</p>
+            </article>
+            <article class="pillar">
+              <h3 class="pillar-title">Center</h3>
+              <p class="pillar-desc">Honest lyricism that brings focus back to clarity, purpose, and self.</p>
+            </article>
+            <article class="pillar">
+              <h3 class="pillar-title">Expand</h3>
+              <p class="pillar-desc">Music meant to inspire broader thinking and a deeper perception of the world.</p>
+            </article>
+          </div>
+
+          <blockquote class="mission-quote">
+            <p>
+              &ldquo;The music will be forever free. In a chaotic world, we need positive energy to spread.&rdquo;
+            </p>
+            <cite>&mdash; Johnnie Hoax</cite>
+          </blockquote>
+        </div>
+
+        <figure class="about-visual reveal">
+          <div class="about-frame">
+            <picture>
+              <source srcset="assets/about-johnnie-hoax.webp" type="image/webp" />
+              <img
+                class="about-img"
+                src="assets/about-johnnie-hoax.jpg"
+                alt="Noir alleyway portrait of Johnnie Hoax in sunglasses and J. Hoax cap holding a gold microphone, flanked by black cats and crows perched on pipes beneath city lights in the mist"
+                width="1200"
+                height="1200"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <figcaption class="about-caption">Original Beats &bull; Original Words &bull; Independent Sound</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. MUSIC SECTION — SOUNDCLOUD EMBEDS
+         ==================================================================== -->
+    <section class="section section-noir" id="music" aria-labelledby="music-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Listen Free</span>
+          <h2 class="section-heading" id="music-heading">The Music</h2>
+          <p class="section-intro">
+            Press play, step out of the noise, and take it with you. Stream directly below — zero paywalls, zero gatekeeping.
+          </p>
+        </div>
+
+        <div class="music-stack">
+          <!-- Playlist 1: #BUYBACKAFRICA (Autoplay ON) -->
+          <article class="release-card reveal" aria-labelledby="playlist-buybackafrica">
+            <div class="release-head">
+              <h3 class="release-title" id="playlist-buybackafrica">
+                <span class="tag-hash">#</span><span class="tag-buyback">BUYBACK</span><span class="tag-africa">AFRICA</span>
+              </h3>
+              <span class="release-meta release-meta--live">Featured Playlist &bull; SoundCloud</span>
+            </div>
+
+            <div class="player-shell" id="player-buybackafrica">
+              <div class="player-placeholder">
+                <span>Loading #BUYBACKAFRICA on SoundCloud&hellip;</span>
+                <button class="player-load-btn" type="button">Load Player Now</button>
+              </div>
+              <iframe
+                title="#BUYBACKAFRICA playlist by Johnnie Hoax on SoundCloud"
+                width="100%"
+                height="300"
+                scrolling="no"
+                frameborder="no"
+                allow="autoplay; encrypted-media"
+                data-src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1854710247&color=%23202a29&auto_play=true&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+              ></iframe>
+              <noscript>
+                <iframe
+                  title="#BUYBACKAFRICA playlist by Johnnie Hoax on SoundCloud"
+                  width="100%"
+                  height="300"
+                  scrolling="no"
+                  frameborder="no"
+                  allow="autoplay; encrypted-media"
+                  src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1854710247&color=%23202a29&auto_play=true&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+                ></iframe>
+              </noscript>
+            </div>
+          </article>
+
+          <!-- Playlist 2: The Senegal EP (Autoplay OFF) -->
+          <article class="release-card release-card--senegal reveal" aria-labelledby="playlist-senegal">
+            <div class="release-head">
+              <h3 class="release-title release-title--gold" id="playlist-senegal">
+                The Senegal EP
+              </h3>
+              <span class="release-meta">EP Release &bull; SoundCloud</span>
+            </div>
+
+            <div class="player-shell" id="player-senegal">
+              <div class="player-placeholder">
+                <span>Loading The Senegal EP on SoundCloud&hellip;</span>
+                <button class="player-load-btn" type="button">Load Player Now</button>
+              </div>
+              <iframe
+                title="The Senegal EP by Johnnie Hoax on SoundCloud"
+                width="100%"
+                height="300"
+                scrolling="no"
+                frameborder="no"
+                allow="autoplay; encrypted-media"
+                data-src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1786217214&color=%23202a29&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+              ></iframe>
+              <noscript>
+                <iframe
+                  title="The Senegal EP by Johnnie Hoax on SoundCloud"
+                  width="100%"
+                  height="300"
+                  scrolling="no"
+                  frameborder="no"
+                  allow="autoplay; encrypted-media"
+                  src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1786217214&color=%23202a29&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+                ></iframe>
+              </noscript>
+            </div>
+          </article>
+        </div>
+
+        <div class="music-footer-note reveal">
+          <span>Want the full catalog and newest drops?</span>
+          <a
+            class="text-link-gold"
+            href="https://soundcloud.com/johnnie-hoax"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Follow Johnnie Hoax on SoundCloud <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. CONNECT / CONTACT SECTION
+         ==================================================================== -->
+    <section class="section section-dark" id="connect" aria-labelledby="connect-heading">
+      <div class="container">
+        <div class="connect-panel reveal">
+          <div class="connect-copy">
+            <span class="eyebrow">Direct Line</span>
+            <h2 class="section-heading" id="connect-heading">Get In Touch</h2>
+            <p>
+              Whether a track shifted your day, you want to connect on a collaboration, or you simply want to share positive energy — reach out directly. Real human, real conversation.
+            </p>
+          </div>
+
+          <div class="connect-actions">
+            <a
+              class="btn btn-whatsapp"
+              id="connect-whatsapp-btn"
+              href="https://wa.me/johnniehoax"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.34 11.92-11.91 0-3.18-1.24-6.17-3.46-8.43zM12.06 21.8h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.22-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.52-5.25c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z" />
+              </svg>
+              <span>WhatsApp</span>
+              <span class="btn-sub">@johnniehoax</span>
+            </a>
+
+            <a
+              class="btn btn-gold"
+              id="connect-email-btn"
+              href="mailto:johnniehoax@proton.me"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>Email</span>
+              <span class="btn-sub">johnniehoax@proton.me</span>
+            </a>
+
+            <a
+              class="btn btn-soundcloud"
+              id="connect-soundcloud-btn"
+              href="https://soundcloud.com/johnnie-hoax"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.56 8.87V17h8.76c1.48 0 2.68-1.2 2.68-2.68 0-1.45-1.15-2.63-2.59-2.68-.32-2.29-2.29-4.06-4.67-4.06-1.69 0-3.17.9-3.99 2.24-.06.09-.19-.21-.19-.95zm-1.48.94c-.41 0-.75.34-.75.75v5.69c0 .41.34.75.75.75s.75-.34.75-.75v-5.69c0-.41-.34-.75-.75-.75zm-2.68 1.56c-.41 0-.75.34-.75.75v4.13c0 .41.34.75.75.75s.75-.34.75-.75v-4.13c0-.41-.34-.75-.75-.75zm-2.68 1.19c-.41 0-.75.34-.75.75v2.94c0 .41.34.75.75.75s.75-.34.75-.75v-2.94c0-.41-.34-.75-.75-.75zm-2.68 1.44c-.41 0-.75.34-.75.75v1.5c0 .41.34.75.75.75s.75-.34.75-.75v-1.5c0-.41-.34-.75-.75-.75z" />
+              </svg>
+              <span>SoundCloud</span>
+              <span class="btn-sub">/johnnie-hoax</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. SUPPORT THE MOVEMENT SECTION
+         ==================================================================== -->
+    <section class="section support-section" id="support" aria-labelledby="support-heading">
+      <div class="container">
+        <div class="support-card reveal">
+          <span class="eyebrow">Keep It Independent</span>
+          <h2 class="section-heading" id="support-heading">Support the Movement</h2>
+
+          <p class="support-text">
+            This music is given freely so anyone, anywhere can press play and receive something uplifting. If the sound has helped calm your mind or expand your perspective and you are in a position to give back, your contribution helps fund new beats, studio time, and keeps every release completely free for everyone.
+          </p>
+
+          <div class="support-cta-wrap">
+            <a
+              class="btn btn-gold btn-donate"
+              id="support-donate-btn"
+              href="https://gate.sc/?url=https%3A%2F%2Fwww.paypal.com%2Fdonate%2F%3Fhosted_button_id%3DTQMP&token=70d498-1-1796914342269"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+              </svg>
+              Donate via PayPal
+            </a>
+
+            <p class="support-reassurance">
+              Never required &mdash; <strong>the music stays free, always.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       6. FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-copy">&copy; Johnnie Hoax. All rights reserved.</p>
+        <p class="footer-tagline">Positive energy for a chaotic world.</p>
+      </div>
+
+      <ul class="footer-links" aria-label="Footer links">
+        <li>
+          <a href="https://soundcloud.com/johnnie-hoax" target="_blank" rel="noopener noreferrer">SoundCloud</a>
+        </li>
+        <li>
+          <a href="https://wa.me/johnniehoax" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </li>
+        <li>
+          <a href="mailto:johnniehoax@proton.me">Email</a>
+        </li>
+        <li>
+          <a
+            href="https://gate.sc/?url=https%3A%2F%2Fwww.paypal.com%2Fdonate%2F%3Fhosted_button_id%3DTQMP&token=70d498-1-1796914342269"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Donate</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
