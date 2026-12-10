@@ -7,10 +7,10 @@ Live site: **https://absyfaber.github.io/johnnie-hoax/**
 
 ## Overview
 
-Single-page urban-noir landing website for independent hip-hop producer, beatmaker, and lyricist **Johnnie Hoax**.
+Single-page urban-noir landing website for independent hype-man and producer **Johnnie Hoax**.
 
 - **Hero & Mission:** Full-viewport cinematic portrait (`#BUYBACKAFRICA`) with forever-free core promise banner.
-- **The Intention:** Artist statement and noir alleyway portrait.
+- **The Intention:** Mission statement and noir alleyway portrait.
 - **The Music:** Lazy-loaded 450px SoundCloud tracklist embed for **#BUYBACKAFRICA** (autoplay on).
 - **Connect:** Direct links to WhatsApp (`@johnniehoax`), Email (`johnniehoax@proton.me`), and SoundCloud (`/johnnie-hoax`).
 - **Support the Movement:** Voluntary Ko-fi support keeping the music free forever.
