@@ -981,6 +981,75 @@ button {
   text-align: right;
 }
 
+/* Editorial Biography, Roots & Initiatives Strip */
+.story-strip {
+  margin-top: clamp(44px, 6vw, 68px);
+  padding-top: clamp(32px, 4.5vw, 48px);
+  border-top: 1px solid var(--line-subtle);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px 48px;
+}
+
+@media (min-width: 860px) {
+  .story-strip {
+    grid-template-columns: 1.35fr 0.95fr;
+    align-items: start;
+  }
+}
+
+.story-heading {
+  font-family: var(--font-subdisplay);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.story-text {
+  font-size: 0.98rem;
+  color: var(--text-silver);
+  opacity: 0.88;
+  line-height: 1.72;
+}
+
+.story-text strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.story-meta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.story-meta-card {
+  padding: 16px 20px;
+  background: linear-gradient(160deg, rgba(24, 28, 34, 0.78) 0%, rgba(13, 16, 20, 0.92) 100%);
+  border: 1px solid var(--line-subtle);
+  border-left: 2px solid rgba(212, 175, 55, 0.45);
+  border-radius: var(--radius-sm);
+}
+
+.story-meta-label {
+  font-family: var(--font-subdisplay);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-pale);
+  margin-bottom: 4px;
+}
+
+.story-meta-value {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
 /* ==========================================================================
    3. MUSIC SECTION — SoundCloud Embeds
    ========================================================================== */

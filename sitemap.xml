@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://johnniehoax.buybackafrica.workers.dev/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://johnniehoax.buybackafrica.workers.dev/assets/og-johnnie-hoax-v2.jpg</image:loc>
+      <image:title>Johnnie Hoax — #BUYBACKAFRICA</image:title>
+      <image:caption>Johnnie Hoax (Joachim Deutschland / Abu Bakr Sy Faber) — Hype-Man and Producer, beats and music for peace.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://johnniehoax.buybackafrica.workers.dev/assets/hero-johnnie-hoax.jpg</image:loc>
+      <image:title>Johnnie Hoax Night City Portrait</image:title>
+      <image:caption>Johnnie Hoax wearing a glowing Africa-shaped gold pendant — #BUYBACKAFRICA.</image:caption>
+    </image:image>
+  </url>
+</urlset>
